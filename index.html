@@ -1,1 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Pomodoro Timer</title>
+  <style>
+    :root {
+      --bg: #fdf8f3;
+      --card: #f3e8de;
+      --primary: #c84b31;
+      --text: #241914;
+      --muted: #6e5a50;
+      --border: #e4d5c8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      color: var(--text);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    .highlight {
+      background: var(--card);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: var(--primary);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Pomodoro Timer</strong> (<code>com.selfproductivity.pomodorotimer</code>) &middot; Effective Date: November 21, 2026</p>
+    </header>
 
+    <div class="highlight">
+      <strong>Short version:</strong> Pomodoro Timer does not require an account, does not show ads, does not use analytics or tracking SDKs, and does not collect, sell, or share your personal data.
+    </div>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>To provide core functionality, the app stores two minimal sets of preferences strictly on your device using Android Jetpack DataStore:</p>
+    <ul>
+      <li><strong>Productivity Statistics:</strong> Daily counts of completed Pomodoro work sessions (automatically pruned after 90 days).</li>
+      <li><strong>Language Preference:</strong> Your chosen in-app display language.</li>
+    </ul>
+    <p>This data never leaves your device and is not transmitted to any developer-controlled server. You can clear it at any time by clearing the app's storage or uninstalling the app.</p>
+
+    <h2>2. Optional In-App Purchase (Google Play Billing)</h2>
+    <p>Pomodoro Timer offers an optional, voluntary one-time contribution (<em>"Support the Developer"</em>). All features of the app remain completely free regardless of whether you make a purchase.</p>
+    <p>Purchases are processed exclusively by <strong>Google Play Billing</strong>. We do not receive, process, or store your payment card details, billing address, or Google account credentials. Google Play handles purchase verification and ownership restoration in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li><strong>Notifications &amp; Vibration:</strong> Used solely to notify you when a focus or break session finishes and to display the active countdown while a timer is running.</li>
+      <li><strong>Foreground Service (Special Use):</strong> Used exclusively while a timer is actively running so the countdown stays accurate when your screen is locked.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Tracking</h2>
+    <p>Pomodoro Timer contains <strong>no advertisements</strong>, <strong>no analytics SDKs</strong>, and <strong>no third-party tracking libraries</strong>. The only external platform integration is Google Play Billing for the optional developer support purchase.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Because Pomodoro Timer does not collect personal information from any user, it does not knowingly collect personal data from children.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>If this Privacy Policy is updated in a future version of the app, the revised version will be posted at this URL with an updated effective date.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:chernokhvostov@gmail.com">chernokhvostov@gmail.com</a>.</p>
+
+    <footer>
+      &copy; 2026 SelfProductivity. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
